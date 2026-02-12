@@ -1,0 +1,15 @@
+{
+  "name": "@averybai/auth-web-core",
+  "version": "1.0.0",
+  "type": "module",
+  "main": "src/index.js",
+  "exports": {
+    ".": "./src/index.js",
+    "./api": "./src/api.js",
+    "./form": "./src/formLogic.js",
+    "./react": "./src/react/index.js"
+  },
+  "peerDependencies": {
+    "react": ">=18.0.0"
+  }
+}

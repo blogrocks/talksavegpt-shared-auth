@@ -1,0 +1,16 @@
+{
+  "name": "@averybai/auth-kit",
+  "version": "1.0.0",
+  "type": "module",
+  "main": "index.mjs",
+  "exports": {
+    ".": "./index.mjs",
+    "./auth": "./auth.mjs",
+    "./session": "./session.mjs",
+    "./oauth": "./oauth.mjs"
+  },
+  "dependencies": {
+    "express": "^5.1.0",
+    "jsonwebtoken": "^9.0.3"
+  }
+}

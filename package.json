@@ -1,0 +1,12 @@
+{
+  "name": "talksavegpt-shared-auth",
+  "private": true,
+  "version": "1.0.0",
+  "workspaces": [
+    "packages/*"
+  ],
+  "scripts": {
+    "lint": "echo 'No lint configured'",
+    "test": "echo 'No tests configured'"
+  }
+}
